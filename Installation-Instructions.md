@@ -4,7 +4,7 @@ Install git
 
 Clone to your system
 
-Place the script wherever you'd like (I have it in /home) as right now, the script outputs the XLSX file _in the same directory_.
+Place the script wherever you'd like (I have it in /home) as right now, the script outputs the CSV file _in the same directory_.  Please note - there is currently a bug where the script outputs an outdated log in `/home` and the current log in `/`
 
 Make sure you have the required dependencies (see [dependencies](https://github.com/echodaniel/asterisk-concurrent-calls/wiki/Dependencies) page) to run it.
 
@@ -15,4 +15,4 @@ To make sure it's running -
 
 `systemctl status concalls.service`
 
-`screen -r` (if you run screen -R you'll kill the detached service)
+`screen -r` (Ctrl+A+D to safely detach and leave everything running)
