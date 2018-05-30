@@ -15,4 +15,4 @@ To make sure it's running -
 
 `systemctl status concalls.service`
 
-`screen -r` (Ctrl+A+D to safely detach and leave everything running)
+`tailf callconcurrency.csv` or `screen -r (Ctrl+A+D to safely detach and leave everything running)` 
